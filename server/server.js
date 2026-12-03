@@ -1,6 +1,7 @@
 require('dotenv').config();
 const express = require('express');
 const axios = require('axios');
+const path = require('path');
 
 const app = express();
 
@@ -26,4 +27,5 @@ app.get('/api/weather', async (req, res) => {
 });
 
 const PORT = 5000;
+app.use(express.static(path.join(__dirname, '../client/dist')));
 app.listen(PORT, () => console.log('server on... http://localhost:5000'));
