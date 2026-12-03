@@ -27,9 +27,9 @@ export default function App() {
 
   return (
     <div className="app">
-      <h1>City</h1>
+      <h1>Enter City For Forecast</h1>
       <input className="input" value={city} onChange={(e) => setCity(e.target.value)} />
-      <button onClick={getWeather}>Search</button>
+      <button className='btn' onClick={getWeather}>Search</button>
 
       {error && <p>{error}</p>}
 
